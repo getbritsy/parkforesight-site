@@ -1,0 +1,28 @@
+{"features":[
+["n105047338",73800,145730,{"highway":"traffic_signals"}],
+["n105170206",65020,138310,{"highway":"traffic_signals"}],
+["n5866301792",186495,172479,{"highway":"bus_stop","name":"Alps Rd at Wilson Ave","public_transport":"platform"}],
+["n5866301793",183079,171615,{"highway":"bus_stop","name":"Alps Rd at Highland Terrace","public_transport":"platform"}],
+["n5866301794",157895,176585,{"highway":"bus_stop","name":"Alps Rd at MacDonald Dr","public_transport":"platform"}],
+["n5866301795",156068,178618,{"highway":"bus_stop","name":"Alps Rd at MacDonald Dr","public_transport":"platform"}],
+["n5866301796",111218,167672,{"highway":"bus_stop","name":"Alps Rd at Osborne Terrace","public_transport":"platform"}],
+["n5866301797",95756,160684,{"highway":"bus_stop","name":"Alps Rd at Barker Pl","public_transport":"platform"}],
+["n5866301798",75074,145793,{"highway":"bus_stop","name":"Alps Rd at Tall Oaks Dr","public_transport":"platform"}],
+["n5866301799",72566,146025,{"highway":"bus_stop","name":"Alps Rd at Nellis Dr","public_transport":"platform"}],
+["n7668465712",128932,77230,{"highway":"crossing"}],
+["n7668465715",129704,78550,{"highway":"crossing"}],
+["n7668465718",128566,79035,{"highway":"crossing"}],
+["n7668465721",128054,78093,{"highway":"crossing"}],
+["n8681821997",7885,159226,{"highway":"bus_stop","name":"French Hill Rd at Moro Terrace","public_transport":"platform"}],
+["n8720617201",14972,158359,{"highway":"bus_stop","name":"French Hill Rd at Witkowski Way","public_transport":"platform"}],
+["n8720649344",30149,148818,{"highway":"bus_stop","name":"French Hill Rd at Rigby CT","public_transport":"platform"}],
+["n8720649345",35307,147874,{"highway":"bus_stop","name":"French Hill Rd at Prospect Rd","public_transport":"platform"}],
+["n9425698171",110087,166986,{"highway":"crossing"}]
+],"lots":[
+["w271366297",{"amenity":"parking"},[[165787,31611,165074,32431,163811,33982,163241,34885,164731,36651,165597,37568,169260,41337,170588,39266,169387,37581,167532,34187,165787,31611]]],
+["w271579836",{"amenity":"parking"},[[128238,36203,127333,41682,130352,42662,130484,42713,133570,43807,133863,40833,133910,36766,128238,36203]]],
+["w271579837",{"amenity":"parking"},[[129251,48208,128450,48842,128096,50719,129138,51029,130721,51568,130570,52345,130368,53234,131445,53591,132211,53856,133050,49550,132456,49409,129251,48208]]],
+["w271599103",{"amenity":"parking"},[[177336,84628,177110,85236,176468,84818,175934,86021,177777,87333,179303,88382,181186,89668,181919,89956,182732,89930,184238,89353,183802,88409,183544,88068,183148,87622,180314,86625,177336,84628]]],
+["w931245769",{"amenity":"parking"},[[17960,31408,17728,32399,18215,32604,18534,31615,17960,31408]]],
+["w1450146994",{"amenity":"parking"},[[36016,129556,32673,130183,33597,138800,36453,138263,36427,137948,36500,137671,36664,137452,36850,137341,36016,129556]]]
+]}

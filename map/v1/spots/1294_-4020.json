@@ -1,0 +1,13 @@
+{"features":[
+["n2004969753",199577,155860,{"highway":"traffic_signals"}],
+["n5268015321",198848,156099,{"highway":"traffic_signals"}],
+["n5519777467",25720,170278,{"highway":"crossing"}],
+["n6961521381",18414,144868,{"highway":"stop"}],
+["n6961581508",70701,141495,{"highway":"crossing"}],
+["n8633373997",199692,160597,{"highway":"traffic_signals"}],
+["n12506678516",201336,159463,{"highway":"traffic_signals"}],
+["n13139703204",161336,206174,{"highway":"traffic_signals"}],
+["n13139703240",172760,200004,{"highway":"crossing"}],
+["n13139703262",169614,206752,{"highway":"crossing"}],
+["n13139703329",159333,208119,{"highway":"traffic_signals"}]
+],"lots":[]}

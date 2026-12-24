@@ -1,0 +1,19 @@
+{"features":[
+["n122775232",71086,24831,{"highway":"stop"}],
+["n123082444",4797,59379,{"highway":"traffic_signals"}],
+["n123109210",112433,-4860,{"highway":"stop"}],
+["n541200854",126219,-7355,{"highway":"stop"}],
+["n2467942560",5159,58204,{"highway":"crossing"}],
+["n2570693914",127509,45149,{"highway":"stop"}],
+["n2570693917",128951,44640,{"highway":"stop"}],
+["n4311964701",122902,123220,{"highway":"stop"}],
+["n4311964710",124318,123311,{"highway":"stop"}],
+["n7915736206",5089,61246,{"highway":"bus_stop","name":"Sunset & Mandeville Canyon","public_transport":"platform"}],
+["n7915736207",4400,57397,{"highway":"bus_stop","name":"Sunset & Mandeville Canyon","public_transport":"platform"}],
+["n8547162661",42963,67379,{"highway":"stop"}],
+["n8547162662",42171,66276,{"highway":"stop"}],
+["n8547162663",39760,66918,{"highway":"stop"}],
+["n8547162664",40063,68261,{"highway":"stop"}],
+["n9188662124",1147,85879,{"highway":"stop"}],
+["n9188662157",59419,110889,{"highway":"stop"}]
+],"lots":[]}

@@ -1,0 +1,21 @@
+{"features":[
+["n29937733",108583,31446,{"highway":"crossing"}],
+["n94338772",190417,4993,{"highway":"crossing"}],
+["n94338817",158902,17860,{"highway":"crossing"}],
+["n4531071085",-3062,21800,{"highway":"bus_stop","name":"Sand Point Way Northeast & Northeast 97th Street","public_transport":"platform"}],
+["n4531071086",27096,22317,{"highway":"bus_stop","name":"Sand Point Way Northeast & Northeast 103rd Street","public_transport":"platform"}],
+["n4531071491",51385,15328,{"highway":"bus_stop","name":"Sand Point Way Northeast & Northeast 106th Street","public_transport":"platform"}],
+["n4531071492",86220,-1507,{"highway":"bus_stop","name":"Sand Point Way Northeast & Northeast 110th Street","public_transport":"platform"}],
+["n4531071505",53534,16260,{"highway":"bus_stop","name":"Sand Point Way Northeast & Northeast 106th Street","public_transport":"platform"}],
+["n4531071506",31275,24243,{"highway":"bus_stop","name":"Sand Point Way Northeast & Northeast 103rd Street","public_transport":"platform"}],
+["n4531071508",92141,-2361,{"highway":"bus_stop","name":"Sand Point Way Northeast & Northeast 110th Street","public_transport":"platform"}],
+["n9462960766",88796,-2780,{"highway":"crossing"}],
+["n9462960768",88439,-1484,{"highway":"crossing"}],
+["n9462960770",89154,-1149,{"highway":"crossing"}],
+["n10695254686",89246,-714,{"highway":"stop"}],
+["n10695254687",88698,-3221,{"highway":"stop"}],
+["n11971270365",-5783,22698,{"highway":"crossing"}],
+["n11971319966",18432,60688,{"highway":"crossing"}],
+["n11971345669",11207,63747,{"highway":"crossing"}],
+["n12138574795",30150,23267,{"highway":"crossing"}]
+],"lots":[]}

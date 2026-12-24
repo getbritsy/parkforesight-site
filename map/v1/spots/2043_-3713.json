@@ -1,0 +1,14 @@
+{"features":[
+["n103692795",153869,206105,{"highway":"traffic_signals"}],
+["n103736699",169486,197059,{"highway":"traffic_signals"}],
+["n10022455449",155203,194844,{"highway":"stop"}],
+["n10022901852",154500,205747,{"highway":"crossing"}],
+["n10022901853",153614,207531,{"highway":"crossing"}],
+["n10022901854",154171,204411,{"highway":"crossing"}],
+["n10022901856",170797,196301,{"highway":"crossing"}],
+["n10025037820",182024,152980,{"highway":"stop"}],
+["n13815569110",171096,194408,{"highway":"bus_stop","name":"Pompton Ave At Montclair Ave","public_transport":"platform"}],
+["n13815569111",172597,196480,{"highway":"bus_stop","name":"Pompton Ave At Montclair Ave","public_transport":"platform"}]
+],"lots":[
+["w618370483",{"amenity":"parking"},[[14304,-7088,12308,-3269,16889,1389,18168,-1049,18795,-2270,14304,-7088]]]
+]}

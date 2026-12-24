@@ -1,0 +1,22 @@
+{"features":[
+["n122559093",88221,198639,{"highway":"stop"}],
+["n122621975",93630,193866,{"highway":"stop"}],
+["n122621994",92340,156609,{"highway":"stop"}],
+["n122862474",178832,153334,{"highway":"stop"}],
+["n122931417",133458,177907,{"highway":"stop"}],
+["n122931433",108107,170943,{"highway":"stop"}],
+["n122931435",98612,163837,{"highway":"stop"}],
+["n123032260",144922,196669,{"highway":"stop"}],
+["n5384463681",185579,186872,{"highway":"crossing"}],
+["n5384463683",181398,204548,{"highway":"crossing"}],
+["n6158343950",187953,208099,{"highway":"crossing"}],
+["n6158343951",188651,208067,{"highway":"crossing"}],
+["n6786362521",180300,204450,{"highway":"stop"}],
+["n6786362522",197782,170405,{"highway":"stop"}],
+["n10940958356",196353,172535,{"highway":"bus_stop","name":"Parkway Calabasas at Paseo Prlmarlo (South)","public_transport":"platform"}],
+["n10940958358",190351,96123,{"highway":"bus_stop","name":"Parkway Calabasas at the Oaks Gate","public_transport":"platform"}],
+["n13832149185",192830,202515,{"highway":"crossing"}]
+],"lots":[
+["w1416644996",{"access":"private","amenity":"parking"},[[192816,-15832,192273,-15761,193276,-4512,193822,-4583,192816,-15832]]],
+["w1563337445",{"amenity":"parking"},[[185769,125387,185388,125909,185228,127344,186206,127610,186381,126160,186448,126177,186524,125518,185769,125387]]]
+]}

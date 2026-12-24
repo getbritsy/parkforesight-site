@@ -1,0 +1,12 @@
+{"features":[
+["n122761988",201088,6973,{"highway":"traffic_signals"}],
+["n123307816",201481,192758,{"highway":"traffic_signals"}],
+["n867377795",201247,-1620,{"highway":"bus_stop","name":"Pacific Coast Highway & Topanga Canyon","public_transport":"platform"}],
+["n5762680511",197165,-7697,{"highway":"stop"}],
+["n6783854353",201122,5520,{"highway":"crossing"}],
+["n6783854374",199936,4770,{"highway":"bus_stop","name":"Pacific Coast Highway & Topanga Canyon","public_transport":"platform"}],
+["n7339727664",202307,6990,{"highway":"crossing"}],
+["n7339727666",202536,8635,{"highway":"crossing"}],
+["n9555521937",201737,195365,{"highway":"bus_stop","name":"Pacific Coast Highway & Porto Marina","public_transport":"platform"}],
+["n9555521938",199416,195240,{"highway":"bus_stop","name":"Pacific Coast Highway & Porto Marina","public_transport":"platform"}]
+],"lots":[]}

@@ -1,0 +1,23 @@
+{"features":[
+["w340180025",200115,206259,{"highway":"secondary","parking:both":"lane","parking:both:orientation":"parallel"},[[192896,208117,200773,206142,206357,204659,206815,204538,207334,204400]]],
+["w340194029",190797,207162,{"highway":"secondary","parking:both":"lane","parking:both:orientation":"parallel"},[[192653,206662,192067,206819,188942,207661]]],
+["w340194039",194437,206177,{"highway":"secondary","parking:both":"lane","parking:both:orientation":"parallel"},[[196222,205693,193663,206397,192653,206662]]],
+["w340194051",198041,205227,{"highway":"secondary","parking:both":"lane","parking:both:orientation":"parallel"},[[199860,204761,196222,205693]]],
+["w340194058",187202,208102,{"highway":"secondary","parking:both":"lane","parking:both:orientation":"parallel"},[[188942,207661,185462,208542]]],
+["w340194060",200162,204692,{"highway":"secondary","parking:right":"lane","parking:right:orientation":"parallel"},[[200465,204623,199860,204761]]],
+["w340194065",203769,203787,{"highway":"secondary","parking:both":"lane","parking:both:orientation":"parallel"},[[207074,202950,206557,203086,203519,203884,200465,204623]]],
+["w1086876173",191621,208459,{"highway":"secondary","parking:left":"lane","parking:left:orientation":"parallel"},[[190347,208801,192039,208348,192258,208290,192896,208117]]],
+["n6594091731",198065,193600,{"emergency":"fire_hydrant"}],
+["n11982100365",203319,202934,{"highway":"stop"}],
+["n11982141489",193663,206397,{"highway":"stop"}],
+["n11982141490",192039,208348,{"highway":"stop"}],
+["n11982141491",192258,208290,{"highway":"crossing"}],
+["n11982141492",192067,206819,{"highway":"crossing"}],
+["n11982141497",193036,208932,{"highway":"crossing"}],
+["n11982141498",205003,192041,{"highway":"stop"}],
+["n11982141499",204282,191842,{"highway":"stop"}],
+["n11982141500",205593,191401,{"highway":"stop"}],
+["n12657056650",192887,205854,{"highway":"bus_stop","name":"Hermosa Avenue / 8th Street","public_transport":"platform"}],
+["n13365825697",196075,204895,{"highway":"crossing"}],
+["n13365825700",203332,202997,{"highway":"crossing"}]
+],"lots":[]}

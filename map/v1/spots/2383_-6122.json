@@ -1,0 +1,14 @@
+{"features":[
+["w267902495",10792,76862,{"amenity":"parking","parking":"surface"},[[11054,74797,9990,78603,10556,78927,11593,74981,11054,74797]]],
+["n60006276",9182,200663,{"highway":"crossing"}],
+["n60006338",16985,160883,{"highway":"crossing"}],
+["n1716676629",4747,116171,{"highway":"crossing"}],
+["n1716678912",8364,81558,{"highway":"crossing"}],
+["n1716680347",11804,67068,{"highway":"crossing"}],
+["n2753030969",5585,139561,{"highway":"crossing"}],
+["n4301360993",11095,74260,{"highway":"bus_stop","public_transport":"platform"}],
+["n9693542118",13816,64114,{"emergency":"fire_hydrant"}],
+["n12324122149",29623,118684,{"highway":"crossing"}]
+],"lots":[
+["w267902495",{"access":"permissive","amenity":"parking","parking":"surface"},[[11054,74797,9990,78603,10556,78927,11593,74981,11054,74797]]]
+]}

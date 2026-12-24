@@ -1,0 +1,27 @@
+{"features":[
+["n122673655",94486,129222,{"highway":"traffic_signals"}],
+["n784290909",64587,161100,{"highway":"traffic_signals"}],
+["n3340287218",187100,39913,{"highway":"traffic_signals"}],
+["n3496914852",153733,65752,{"highway":"traffic_signals"}],
+["n12953163098",155890,69948,{"highway":"bus_stop","name":"Branford / Glenoaks","public_transport":"platform"}],
+["n12953163099",156099,67543,{"highway":"bus_stop","name":"Branford / Glenoaks","public_transport":"platform"}],
+["n12953191380",187740,37983,{"highway":"bus_stop","name":"Glenoaks / Montague","public_transport":"platform"}],
+["n12953191386",186402,41751,{"highway":"bus_stop","name":"Glenoaks / Montague","public_transport":"platform"}],
+["n13036622744",22945,29006,{"highway":"bus_stop","name":"San Fernando / Truesdale","public_transport":"platform"}],
+["n13036622745",21876,33174,{"highway":"bus_stop","name":"San Fernando / Truesdale","public_transport":"platform"}],
+["n13103045622",93980,131003,{"highway":"bus_stop","name":"Glenoaks / Truesdale","public_transport":"platform"}],
+["n13103045630",94506,126682,{"highway":"bus_stop","name":"Glenoaks / Truesdale","public_transport":"platform"}],
+["n13103045638",153138,68382,{"highway":"bus_stop","name":"Glenoaks / Branford","public_transport":"platform"}],
+["n13103045644",150823,67156,{"highway":"bus_stop","name":"Glenoaks / Branford","public_transport":"platform"}],
+["n13103049258",62928,163780,{"highway":"bus_stop","name":"Glenoaks / Sheldon","public_transport":"platform"}],
+["n13103049259",65751,157093,{"highway":"bus_stop","name":"Glenoaks / Sheldon","public_transport":"platform"}]
+],"lots":[
+["w342727878",{"access":"private","amenity":"parking","name":"Metro Bus"},[[157614,81709,146883,91306,167061,119164,167840,119775,168524,119742,169020,119306,169535,117650,170754,111086,172355,102461,172357,101535,157614,81709]]],
+["w375805818",{"amenity":"parking"},[[184872,96879,179545,96889,179547,97993,184874,97983,184872,96879]]],
+["w375805819",{"amenity":"parking"},[[184098,98981,179249,99015,179255,100108,184103,100074,184098,98981]]],
+["w375805820",{"amenity":"parking"},[[180017,95234,180008,95991,185266,96081,185275,95324,183501,95294,180017,95234]]],
+["w375805821",{"amenity":"parking"},[[178381,105219,178370,105952,182270,106038,182281,105305,178381,105219]]],
+["w375805822",{"amenity":"parking"},[[183293,103266,178649,103296,178654,104374,183298,104345,183293,103266]]],
+["w375805823",{"amenity":"parking"},[[183654,101139,178974,101143,178975,102181,183654,102177,183654,101603,183654,101139]]],
+["w753286053",{"amenity":"parking"},[[154407,68649,151580,71412,155061,76133,156369,74818,158652,77876,158076,78530,158140,78630,157452,79365,158165,80337,158306,81571,161551,86050,163979,83549,167484,88588,165259,91140,169920,97315,171904,95143,171305,94211,170945,93694,170801,93078,170735,92246,170962,91455,168329,87619,154407,68649]]]
+]}

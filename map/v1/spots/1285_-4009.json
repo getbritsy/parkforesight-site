@@ -1,0 +1,33 @@
+{"features":[
+["n3586317201",-5247,178352,{"highway":"traffic_signals"}],
+["n4230785695",26573,197561,{"highway":"traffic_signals"}],
+["n4230785696",27671,195257,{"highway":"traffic_signals"}],
+["n7554983358",-2149,182408,{"highway":"bus_stop","name":"Crandon Boulevard & Ocean Lane Drive","public_transport":"platform"}],
+["n7554983359",-2470,178880,{"highway":"bus_stop","name":"Crandon Boulevard & Harbor Drive","public_transport":"platform"}],
+["n7555396313",25940,193348,{"highway":"bus_stop","name":"Rickenbacker Causeway & Fire Station","public_transport":"platform"}],
+["n8792497743",12656,197800,{"highway":"crossing"}],
+["n8792500524",19161,198507,{"highway":"crossing"}],
+["n10825594554",20072,196210,{"highway":"stop"}],
+["n10825594555",22295,192797,{"highway":"stop"}],
+["n10825594557",21951,192679,{"highway":"stop"}],
+["n13461600956",3048,181928,{"highway":"crossing"}],
+["n13461600957",240,180294,{"highway":"crossing"}],
+["n13461600958",-3534,178213,{"highway":"crossing"}],
+["n13461638332",363,183694,{"highway":"crossing"}],
+["n13461638333",3123,185183,{"highway":"crossing"}],
+["n13461650228",-5781,175452,{"highway":"crossing"}],
+["n13461650229",-5854,173117,{"highway":"crossing"}],
+["n13461650230",-5832,171890,{"highway":"crossing"}],
+["n13461650231",-5847,168394,{"highway":"crossing"}],
+["n13461650232",-5733,166972,{"highway":"crossing"}],
+["n13461650233",-5666,164530,{"highway":"crossing"}],
+["n13461650235",-5080,161568,{"highway":"crossing"}],
+["n13461650242",-5637,150996,{"highway":"crossing"}],
+["n13461650243",-5630,149227,{"highway":"crossing"}],
+["n13461650244",-5672,142979,{"highway":"crossing"}],
+["n13475874862",-5765,179555,{"highway":"crossing"}],
+["n13475874863",-5513,178213,{"highway":"crossing"}]
+],"lots":[
+["w336955262",{"access":"private","amenity":"parking"},[[72137,192180,75022,203987,82429,201297,84090,198864,72137,192180]]],
+["w352085203",{"amenity":"parking"},[[-5838,118300,-6158,118724,-5686,119162,-6035,119623,-6280,119949,-1447,124436,-534,123224,-5838,118300]]]
+]}

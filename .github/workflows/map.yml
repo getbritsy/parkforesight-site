@@ -1,0 +1,35 @@
+name: Weekly map copy
+
+on:
+  schedule:
+    # Sundays at 09:17 UTC, after the weekly city downloads are renewed on Saturday.
+    - cron: '17 9 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: map
+
+jobs:
+  map:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -yq osmium-tool
+      - run: node tools/make-map.mjs
+      - name: Save the new map
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add map
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git commit -qm "Weekly map copy"
+          git pull --rebase -q
+          git push
+      - name: Publish the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

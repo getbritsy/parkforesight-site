@@ -1,0 +1,19 @@
+{"features":[
+["n1039701175",77063,185062,{"highway":"bus_stop","name":"Southwest 192nd Avenue & Southwest 36500 Block","public_transport":"platform"}],
+["n1039701441",77043,186148,{"highway":"bus_stop","name":"Southwest 192nd Avenue & Southwest 36500 Block","public_transport":"platform"}],
+["n11118860480",140535,206639,{"highway":"stop"}],
+["n11118860481",149442,186135,{"highway":"stop"}],
+["n11118860482",131091,186305,{"highway":"stop"}],
+["n11118860483",131009,184292,{"highway":"stop"}],
+["n11118988631",204597,185850,{"highway":"stop"}],
+["n11118988632",195665,185724,{"highway":"stop"}],
+["n11118988633",203929,205366,{"highway":"stop"}],
+["n11118988634",196307,205319,{"highway":"stop"}],
+["n11118988635",194836,205314,{"highway":"stop"}],
+["n11118988636",187495,205351,{"highway":"stop"}],
+["n11118988637",185727,205364,{"highway":"stop"}],
+["n11118988638",186285,185767,{"highway":"stop"}],
+["n11118988639",185433,183651,{"highway":"stop"}]
+],"lots":[
+["w192787429",{"amenity":"parking","parking":"surface"},[[-11796,81435,-11796,83238,-4947,83238,-4947,81435,-11796,81435]]]
+]}

@@ -1,0 +1,10 @@
+{"features":[
+["n123307441",193789,-4272,{"highway":"traffic_signals"}],
+["n123307468",180865,98821,{"highway":"traffic_signals"}],
+["n123307509",180049,182325,{"highway":"crossing"}],
+["n123334092",182286,99110,{"highway":"crossing"}],
+["n7340017316",181060,97620,{"highway":"crossing"}],
+["n7960787469",190207,47251,{"highway":"crossing"}],
+["n9555521947",183093,116784,{"highway":"bus_stop","name":"Pacific Coast Highway & Rambla Vista","public_transport":"platform"}],
+["n9555521948",180721,117355,{"highway":"bus_stop","name":"Pacific Coast Highway & Rambla Vista","public_transport":"platform"}]
+],"lots":[]}

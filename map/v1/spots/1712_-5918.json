@@ -1,0 +1,17 @@
+{"features":[
+["n122580385",98236,131510,{"highway":"traffic_signals"}],
+["n122580421",202316,204642,{"highway":"traffic_signals"}],
+["n123681014",85700,25160,{"highway":"stop"}],
+["n1857833152",70579,25324,{"highway":"traffic_signals"}],
+["n13143590920",71669,21119,{"highway":"bus_stop","name":"Sunland / Wheatland","public_transport":"platform"}],
+["n13143590923",69538,28341,{"highway":"bus_stop","name":"Sunland / Wheatland","public_transport":"platform"}],
+["n13143590924",73960,81777,{"highway":"bus_stop","name":"Sunland / Wornom","public_transport":"platform"}],
+["n13143590925",71797,79683,{"highway":"bus_stop","name":"Sunland / Wornom","public_transport":"platform"}],
+["n13143590926",99668,130800,{"highway":"bus_stop","name":"Sunland / Shadow Island","public_transport":"platform"}],
+["n13143590927",97080,131874,{"highway":"bus_stop","name":"Sunland / Shadow Island","public_transport":"platform"}],
+["n13143590932",120055,142861,{"highway":"bus_stop","name":"Sunland / Rancho Caballo","public_transport":"platform"}],
+["n13143590933",125094,148149,{"highway":"bus_stop","name":"Sunland / Rancho Caballo","public_transport":"platform"}],
+["n13143590934",203665,206609,{"highway":"bus_stop","name":"Sunland / La Canada","public_transport":"platform"}]
+],"lots":[
+["w1368028854",{"access":"permissive","amenity":"parking"},[[108698,198323,108588,199721,108616,201233,108578,202510,108854,202517,109115,202524,109140,201597,110236,201678,110072,198530,108698,198323]]]
+]}

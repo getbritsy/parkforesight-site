@@ -1,0 +1,28 @@
+{"features":[
+["n122627057",203248,107366,{"highway":"stop"}],
+["n1738874380",175700,116840,{"highway":"traffic_signals"}],
+["n4660308899",192433,93670,{"highway":"stop"}],
+["n6253253724",174407,94318,{"highway":"crossing"}],
+["n6253253955",188620,91394,{"highway":"crossing"}],
+["n6253253956",187573,91456,{"highway":"crossing"}],
+["n6319185600",186865,184710,{"highway":"crossing"}],
+["n6319185603",187844,182833,{"highway":"crossing"}],
+["n6319185604",187236,183278,{"highway":"crossing"}],
+["n6581741055",191214,92421,{"highway":"crossing"}],
+["n6786407612",138616,50957,{"highway":"stop"}],
+["n6786527275",183243,168099,{"highway":"stop"}],
+["n6786527276",186583,184899,{"highway":"stop"}],
+["n6786529185",182761,193202,{"highway":"stop"}],
+["n9856722764",181970,165083,{"highway":"bus_stop","name":"Mulholland Highway @ Declaration Avenue","public_transport":"platform"}],
+["n9856786999",195263,93256,{"highway":"bus_stop","name":"Old Topanga Canyon @ Calabasas High School","public_transport":"platform"}],
+["n10941083448",174980,106955,{"highway":"bus_stop","name":"Mulholland Highway at Calabasas High School","public_transport":"platform"}],
+["n13784033625",163893,94742,{"highway":"traffic_signals"}],
+["n13784033626",165330,94309,{"highway":"traffic_signals"}],
+["n13784033627",165455,95825,{"highway":"traffic_signals"}],
+["n13784033628",166675,94701,{"highway":"stop"}],
+["n13788204450",189001,85867,{"highway":"crossing"}],
+["n13788220521",167069,96242,{"highway":"crossing"}],
+["n13788220522",166824,96765,{"highway":"crossing"}]
+],"lots":[
+["w884647702",{"amenity":"parking"},[[156445,86439,155903,88183,157826,89341,158288,88049,156445,86439]]]
+]}

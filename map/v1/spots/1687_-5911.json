@@ -1,0 +1,21 @@
+{"features":[
+["n1393035696",156311,192696,{"highway":"stop"}],
+["n3834495168",163759,204367,{"highway":"stop"}],
+["n3834495174",158417,191332,{"highway":"stop"}],
+["n4375064543",153909,193704,{"highway":"stop"}],
+["n4375064568",155220,193203,{"highway":"stop"}],
+["n6356005334",185630,180500,{"highway":"bus_stop","name":"Residence Inn","public_transport":"platform"}],
+["n8232573735",182003,201520,{"highway":"crossing"}],
+["n10796613938",76159,154834,{"highway":"stop"}],
+["n10796636898",120239,159148,{"highway":"stop"}],
+["n10796636899",123003,157100,{"highway":"stop"}],
+["n10799278111",92932,164639,{"highway":"stop"}],
+["n10799278112",92936,167975,{"highway":"stop"}],
+["n10857453070",117914,159727,{"highway":"stop"}],
+["n10931118573",159250,160514,{"highway":"traffic_signals"}],
+["n10931118574",160419,158720,{"highway":"traffic_signals"}],
+["n10931118575",157921,156805,{"highway":"traffic_signals"}],
+["n10931118576",156636,158823,{"highway":"traffic_signals"}],
+["n13103198940",189861,181348,{"highway":"crossing"}],
+["n13103198941",190740,180752,{"highway":"crossing"}]
+],"lots":[]}

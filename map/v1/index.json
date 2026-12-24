@@ -1,0 +1,48 @@
+{
+ "made": "2026-12-24",
+ "license": "© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+ "cities": {
+  "Miami-Dade": {
+   "tiles": 1716,
+   "features": 118501,
+   "lots": 4002,
+   "roads": 190149
+  },
+  "Los Angeles": {
+   "tiles": 891,
+   "features": 184408,
+   "lots": 14140,
+   "roads": 283290
+  },
+  "New York City": {
+   "tiles": 690,
+   "features": 252409,
+   "lots": 14857,
+   "roads": 235151
+  },
+  "Chicago": {
+   "tiles": 440,
+   "features": 216671,
+   "lots": 14669,
+   "roads": 164818
+  },
+  "San Francisco": {
+   "tiles": 72,
+   "features": 38966,
+   "lots": 1412,
+   "roads": 23548
+  },
+  "Seattle": {
+   "tiles": 168,
+   "features": 71253,
+   "lots": 5313,
+   "roads": 71235
+  },
+  "Washington, DC": {
+   "tiles": 132,
+   "features": 77636,
+   "lots": 10252,
+   "roads": 81117
+  }
+ }
+}

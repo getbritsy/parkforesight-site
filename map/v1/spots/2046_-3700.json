@@ -1,0 +1,25 @@
+{"features":[
+["w442870880",81304,48868,{"amenity":"parking","parking":"surface"},[[81688,47645,79950,47781,80053,50091,82658,49887,82594,48468,81727,48536,81688,47645]]],
+["w628601313",185257,127770,{"amenity":"parking","parking":"surface"},[[186736,123256,183440,123475,183715,130715,184966,130631,185029,132285,187074,132148,186736,123256]]],
+["w1346100818",73242,44838,{"amenity":"parking","parking":"surface"},[[68441,42501,68237,46066,78247,47175,78131,43880,77227,43751,68441,42501]]],
+["n103110391",78713,39826,{"highway":"traffic_signals"}],
+["n103128926",37444,30416,{"highway":"traffic_signals"}],
+["n103185384",94420,43640,{"highway":"traffic_signals"}],
+["n103249237",202866,9499,{"highway":"traffic_signals"}],
+["n103267731",121139,43357,{"highway":"traffic_signals"}],
+["n103270623",145434,47887,{"highway":"traffic_signals"}],
+["n4060565137",199239,59935,{"highway":"bus_stop","name":"Washington Avenue at Madison Avenue","public_transport":"platform"}],
+["n4060565138",79605,39094,{"highway":"bus_stop","name":"Washington Avenue at Main Street","public_transport":"platform"}],
+["n4084073934",81130,41551,{"highway":"bus_stop","name":"Washington Avenue at Main Street","public_transport":"platform"}],
+["n4084073936",189311,58996,{"highway":"bus_stop","name":"Washington Avenue at Quackenbush Avenue","public_transport":"platform"}],
+["n13320415995",162735,52844,{"highway":"crossing"}],
+["n13320415996",162041,51614,{"highway":"crossing"}],
+["n13320415997",163531,51934,{"highway":"crossing"}],
+["n13320415998",162929,50733,{"highway":"crossing"}]
+],"lots":[
+["w442870880",{"amenity":"parking","parking":"surface"},[[81688,47645,79950,47781,80053,50091,82658,49887,82594,48468,81727,48536,81688,47645]]],
+["w533234111",{"access":"customers","amenity":"parking"},[[152253,52780,152180,53435,152357,53967,152507,54417,152347,55611,153851,55992,154756,55867,155388,55780,155308,53444,152253,52780]]],
+["w628601292",{"amenity":"parking"},[[168862,124720,168336,124777,168369,125309,167001,125457,167337,130913,169231,130709,168862,124720]]],
+["w628601313",{"access":"private","amenity":"parking","parking":"surface"},[[186736,123256,183440,123475,183715,130715,184966,130631,185029,132285,187074,132148,186736,123256]]],
+["w1346100818",{"access":"customers","amenity":"parking","fee":"no","parking":"surface"},[[68441,42501,68237,46066,78247,47175,78131,43880,77227,43751,68441,42501]]]
+]}

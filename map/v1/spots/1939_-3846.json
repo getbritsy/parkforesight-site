@@ -1,0 +1,22 @@
+{"features":[
+["n50210676",205890,96170,{"highway":"traffic_signals"}],
+["n12103620550",189356,203291,{"highway":"crossing"}],
+["n12103620564",177747,208413,{"highway":"crossing"}],
+["n13207145357",204243,91775,{"highway":"bus_stop","name":"Allentown Rd at Brinkley Rd","public_transport":"platform"}],
+["n13207145358",187172,70891,{"highway":"bus_stop","name":"Allentown Rd at Coolridge Rd","public_transport":"platform"}],
+["n13207145359",182802,68796,{"highway":"bus_stop","name":"Allentown Rd at Coolridge Rd","public_transport":"platform"}],
+["n13207145366",199254,167324,{"highway":"bus_stop","name":"Old Branch Av #6510","public_transport":"platform"}],
+["n13207145367",199461,165414,{"highway":"bus_stop","name":"Old Branch Av #6505","public_transport":"platform"}],
+["n13207145368",164019,49064,{"highway":"bus_stop","name":"Allentown Rd at Westchester Ct","public_transport":"platform"}],
+["n13207145369",168391,55426,{"highway":"bus_stop","name":"Allentown Rd at Westchester Ct","public_transport":"platform"}],
+["n13207145372",154430,45466,{"highway":"bus_stop","name":"Allentown Rd at Westchester Dr","public_transport":"platform"}],
+["n13207145373",137736,25541,{"highway":"bus_stop","name":"Allentown Rd at Dodge Ln","public_transport":"platform"}],
+["n13207145374",136443,26190,{"highway":"bus_stop","name":"Allentown Rd at Kingston Dr","public_transport":"platform"}],
+["n13207145375",131254,-593,{"highway":"bus_stop","name":"Allentown Rd at Karen Anne Dr","public_transport":"platform"}],
+["n13207145376",130250,1741,{"highway":"bus_stop","name":"Allentown Rd at Karen Anne Dr","public_transport":"platform"}],
+["n13735886510",159649,192697,{"highway":"bus_stop","name":"Old Branch Av #6811","public_transport":"platform"}],
+["n13735886511",160354,194086,{"highway":"bus_stop","name":"Old Branch Av #6811","public_transport":"platform"}]
+],"lots":[
+["w243872541",{"amenity":"parking"},[[132276,-16273,131649,-16085,131691,-15442,131252,-15173,132506,-11257,130081,-10077,130750,-7770,134931,-10024,134074,-12572,133572,-12303,132276,-16273]]],
+["w245014367",{"amenity":"parking"},[[132711,138758,130746,140689,131060,141253,131938,141601,132084,142138,133485,141011,133652,139938,133276,139000,132899,138812,132711,138758]]]
+]}

@@ -1,0 +1,11 @@
+{"features":[
+["n122981808",174186,118320,{"highway":"crossing"}],
+["n123307635",174949,119406,{"highway":"traffic_signals"}],
+["n867822459",174646,117020,{"highway":"bus_stop","name":"Pacific Coast Highway & Big Rock","public_transport":"platform"}],
+["n867822945",175753,118464,{"highway":"crossing"}],
+["n6783854375",172819,118580,{"highway":"bus_stop","name":"Pacific Coast Highway & Big Rock","public_transport":"platform"}],
+["n6783854380",178313,13870,{"highway":"bus_stop","public_transport":"platform"}],
+["n6783854381",176762,6530,{"highway":"bus_stop","public_transport":"platform"}],
+["n9555521945",176370,12360,{"highway":"crossing"}],
+["n9555521946",177565,1272,{"highway":"crossing"}]
+],"lots":[]}
