@@ -464,7 +464,17 @@
 ["n14004823587",62553,196514,{"highway":"bus_stop","name":"Lincoln Park At Washington St","public_transport":"platform"}],
 ["n14253406709",201726,163802,{"highway":"bus_stop","name":"W Market St 165'E Of Richmond S","public_transport":"platform"}],
 ["n14394516148",20504,197049,{"highway":"bus_stop","name":"Broad St At Murray St","public_transport":"platform"}],
-["n14394516149",30696,206048,{"highway":"bus_stop","name":"Broad St At Parkhurst St","public_transport":"platform"}]
+["n14394516149",30696,206048,{"highway":"bus_stop","name":"Broad St At Parkhurst St","public_transport":"platform"}],
+["n14519451542",144002,100812,{"highway":"bus_stop","name":"Springfield Ave At Hayes St","public_transport":"platform"}],
+["n14519451543",139208,84141,{"highway":"bus_stop","name":"Springfield Ave At Sayre St","public_transport":"platform"}],
+["n14519451544",140374,82653,{"highway":"bus_stop","name":"Springfield Ave At Bedford St","public_transport":"platform"}],
+["n14519451550",134593,61209,{"highway":"bus_stop","name":"Springfield Ave At West Kinney St","public_transport":"platform"}],
+["n14519451555",136067,58705,{"highway":"bus_stop","name":"Springfield Ave At Hunterdon St","public_transport":"platform"}],
+["n14519451556",131050,42792,{"highway":"bus_stop","name":"Springfield Ave At Bergen St","public_transport":"platform"}],
+["n14519451566",132638,41974,{"highway":"bus_stop","name":"Springfield Ave At Bergen St","public_transport":"platform"}],
+["n14519451571",126402,19514,{"highway":"bus_stop","name":"Springfield Ave At Fairmount Ave","public_transport":"platform"}],
+["n14519451576",125345,5245,{"highway":"bus_stop","name":"Springfield Ave At South 6Th St","public_transport":"platform"}],
+["n14519451577",121754,-3865,{"highway":"bus_stop","name":"Springfield Ave At Jacob St","public_transport":"platform"}]
 ],"lots":[
 ["w261716915",{"amenity":"parking","parking":"surface"},[[135024,67996,134848,68663,134375,68533,133391,72678,131224,71773,130773,73695,135549,75675,135864,75871,136065,75008,136544,74832,135666,70533,135233,70705,135624,68962,135501,68136,135024,67996]]],
 ["w261717525",{"amenity":"parking","parking":"surface"},[[98638,109703,97120,115987,98770,116682,100289,110398,98638,109703]]],

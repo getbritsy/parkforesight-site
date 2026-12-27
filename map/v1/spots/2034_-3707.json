@@ -4,7 +4,8 @@
 ["n12972798948",200517,20406,{"highway":"crossing"}],
 ["n12972798950",202056,20264,{"highway":"crossing"}],
 ["n12972798952",201371,17949,{"highway":"crossing"}],
-["n12972798954",199781,18826,{"highway":"crossing"}]
+["n12972798954",199781,18826,{"highway":"crossing"}],
+["n14517443136",195289,101849,{"highway":"bus_stop","name":"Firmenich Way At Doremus Ave#","public_transport":"platform"}]
 ],"lots":[
 ["w1243160899",{"access":"private","amenity":"parking"},[[196511,107841,195825,109900,200704,112084,201334,109997,196511,107841]]]
 ]}

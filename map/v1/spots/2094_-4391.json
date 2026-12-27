@@ -285,7 +285,7 @@
 ["n6848716678",-4352,143020,{"highway":"bus_stop","name":"Madison & Elgin","public_transport":"platform"}],
 ["n6901463688",82874,148542,{"highway":"bus_stop","name":"Harlem & Lake","public_transport":"platform"}],
 ["n7625441770",30861,110238,{"highway":"crossing"}],
-["n7986874127",82382,49496,{"highway":"bus_stop","name":"Lake & Lathrop","public_transport":"platform"}],
+["n7986874127",82521,49496,{"highway":"bus_stop","name":"Lake & Lathrop","public_transport":"platform"}],
 ["n7986874128",84339,54467,{"highway":"bus_stop","name":"Lake & Lathrop","public_transport":"platform"}],
 ["n7995694115",81469,3599,{"highway":"crossing"}],
 ["n7995694120",82370,2344,{"highway":"crossing"}],

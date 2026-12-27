@@ -1345,7 +1345,8 @@
 ["n14468778763",132554,183200,{"highway":"traffic_signals"}],
 ["n14468778764",133778,178503,{"highway":"traffic_signals"}],
 ["n14481922978",48752,61302,{"highway":"crossing"}],
-["n14481922979",46394,59296,{"highway":"traffic_signals"}]
+["n14481922979",46394,59296,{"highway":"traffic_signals"}],
+["n14512191002",74524,196305,{"highway":"bus_stop","name":"Independence Ave SW at 6th St SW","public_transport":"platform"}]
 ],"lots":[
 ["w48081191",{"access":"private","amenity":"parking","parking":"street_side"},[[203837,193680,203828,195722,205046,195732,205055,193689,203837,193680]]],
 ["w48085029",{"amenity":"parking","parking":"street_side"},[[19377,171461,19145,171513,19165,176177,19375,176206,19377,171461]]],

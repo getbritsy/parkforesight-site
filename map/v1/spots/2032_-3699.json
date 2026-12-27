@@ -71,6 +71,8 @@
 ["w1361291407",78910,75520,{"highway":"trunk","parking:lane:both:width":"13'"},[[80929,80391,80861,79412,80141,77588,79801,76733,79446,75849,78348,73129,76892,70648]]],
 ["w1497519221",135046,9285,{"highway":"tertiary","parking:both":"lane","parking:both:orientation":"parallel"},[[136671,13469,136463,12936,133699,5820,133420,5100]]],
 ["w1497519223",136521,27138,{"highway":"tertiary","parking:lane:both":"parallel","parking:lane:both:parallel":"on_street"},[[132260,30231,132549,29641,139810,24706,140108,24503,140783,24045]]],
+["w1596498842",15571,206112,{"highway":"secondary","parking:right":"no"},[[16349,205963,15529,206121,14794,206260]]],
+["w1596498843",13854,206437,{"highway":"secondary","parking:right":"no"},[[14794,206260,13863,206435,12914,206614]]],
 ["n42460832",91753,33954,{"highway":"traffic_signals"}],
 ["n42460836",88275,25098,{"highway":"traffic_signals"}],
 ["n42460839",84810,16306,{"highway":"traffic_signals"}],

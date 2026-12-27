@@ -458,7 +458,7 @@
 ["n13350717161",74092,112832,{"highway":"crossing"}],
 ["n13437248932",164997,112401,{"highway":"crossing"}],
 ["n13464407399",8114,166420,{"highway":"crossing"}],
-["n13464544617",8795,170746,{"highway":"crossing"}],
+["n13464544617",8664,170452,{"highway":"crossing"}],
 ["n13702788616",-4951,185374,{"highway":"bus_stop","name":"Quarry Shopping Center / Ross","public_transport":"platform"}],
 ["n13759553330",10780,172481,{"highway":"bus_stop","name":"Joliet & Country Club Park","public_transport":"platform"}],
 ["n13759553333",10453,176954,{"highway":"bus_stop","name":"Joliet & Country Club Park","public_transport":"platform"}],

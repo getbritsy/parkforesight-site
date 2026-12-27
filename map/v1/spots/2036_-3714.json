@@ -106,6 +106,7 @@
 ["n12853038786",6665,203173,{"highway":"crossing"}],
 ["n12853044702",8424,205918,{"highway":"crossing"}],
 ["n12853102980",25554,192913,{"highway":"crossing"}],
+["n12853102986",22169,204924,{"highway":"bus_stop","name":"Springfield Ave At Vermont St","public_transport":"platform"}],
 ["n13438323324",-1660,48835,{"highway":"crossing"}],
 ["n13438323325",-163,58388,{"highway":"crossing"}],
 ["n13438323501",-3835,34701,{"highway":"crossing"}],
@@ -261,7 +262,17 @@
 ["n14316309181",6433,98296,{"highway":"crossing"}],
 ["n14316309182",7229,97127,{"highway":"crossing"}],
 ["n14316309183",6168,96443,{"highway":"crossing"}],
-["n14316309202",-402,46198,{"highway":"crossing"}]
+["n14316309202",-402,46198,{"highway":"crossing"}],
+["n14519964876",16907,178966,{"highway":"bus_stop","name":"Springfield Ave At Tuscan St","public_transport":"platform"}],
+["n14519964877",13471,142172,{"highway":"bus_stop","name":"Springfield Ave At Rutgers St","public_transport":"platform"}],
+["n14519964878",8997,121943,{"highway":"bus_stop","name":"Springfield Ave At Princeton St","public_transport":"platform"}],
+["n14519964879",6253,89418,{"highway":"bus_stop","name":"Springfield Ave At Park Ave","public_transport":"platform"}],
+["n14519964880",2307,74683,{"highway":"bus_stop","name":"Springfield Ave At Indiana St","public_transport":"platform"}],
+["n14519964881",518,51973,{"highway":"bus_stop","name":"Springfield Ave At Broadview Ave","public_transport":"platform"}],
+["n14519964882",-1542,49622,{"highway":"bus_stop","name":"Springfield Ave 187' E Of Laurel Ave.","public_transport":"platform"}],
+["n14519964887",-2865,25278,{"highway":"bus_stop","name":"Millburn Ave At Springfield Ave","public_transport":"platform"}],
+["n14519964888",3826,14798,{"highway":"bus_stop","name":"Millburn Ave At Manley Terrace","public_transport":"platform"}],
+["n14519964889",8034,2781,{"highway":"bus_stop","name":"Millburn Ave At Mildred Terrace","public_transport":"platform"}]
 ],"lots":[
 ["w262489821",{"access":"customers","amenity":"parking"},[[120555,29058,118236,30111,119070,32782,121046,31244,120555,29058]]],
 ["w262489823",{"access":"customers","amenity":"parking"},[[119402,23472,115733,25577,116972,30013,120899,27957,119402,23472]]],

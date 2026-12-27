@@ -88,7 +88,7 @@
 ["n4374604087",192635,102581,{"highway":"bus_stop","name":"Milwaukee & Imlay","public_transport":"platform"}],
 ["n4374604088",100003,193283,{"highway":"bus_stop","name":"Milwaukee & Peterson","public_transport":"platform"}],
 ["n4374604789",121244,172844,{"highway":"bus_stop","name":"Milwaukee & Elston","public_transport":"platform"}],
-["n4374604790",119848,170176,{"highway":"bus_stop","name":"Milwaukee & Holbrook","public_transport":"platform"}],
+["n4374604790",119878,170321,{"highway":"bus_stop","name":"Milwaukee & Holbrook","public_transport":"platform"}],
 ["n4469579276",86437,205952,{"highway":"bus_stop","name":"Milwaukee & Medina","public_transport":"platform"}],
 ["n4469579278",86496,201607,{"highway":"bus_stop","name":"Milwaukee & Medina","public_transport":"platform"}],
 ["n4680932636",138854,123855,{"highway":"bus_stop","name":"Nagle & Raven","public_transport":"platform"}],

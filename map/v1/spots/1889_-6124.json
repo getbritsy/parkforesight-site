@@ -390,7 +390,7 @@
 ["n6368211013",28424,110750,{"highway":"bus_stop","name":"Clement Street & 10th Avenue","public_transport":"platform"}],
 ["n6368211014",29290,131171,{"highway":"bus_stop","name":"Clement Street & 8th Avenue","public_transport":"platform"}],
 ["n6368211015",30259,151960,{"highway":"bus_stop","name":"Clement Street & 6th Avenue","public_transport":"platform"}],
-["n6368211016",31195,174033,{"name":"Clement Street & 4th Avenue","public_transport":"platform"}],
+["n6368211016",31195,174033,{"highway":"bus_stop","name":"Clement Street & 4th Avenue","public_transport":"platform"}],
 ["n6368211017",32766,206120,{"highway":"bus_stop","name":"Clement Street & Arguello Boulevard","public_transport":"platform"}],
 ["n6368211237",53936,206998,{"highway":"bus_stop","name":"Arguello Boulevard & California Street","public_transport":"platform"}],
 ["n6368211255",30774,200999,{"highway":"bus_stop","name":"Clement Street & 2nd Avenue","public_transport":"platform"}],

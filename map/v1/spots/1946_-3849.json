@@ -452,9 +452,7 @@
 ["n12125540425",54556,149389,{"highway":"bus_stop","name":"Bladensburg Rd NE at South Dakota Ave NE","public_transport":"platform"}],
 ["n12125540426",53875,152901,{"highway":"bus_stop","name":"Bladensburg Rd NE at South Dakota Ave NE","public_transport":"platform"}],
 ["n12125540431",85352,191682,{"highway":"bus_stop","name":"Bladensburg Rd NE at Banneker Dr NE","public_transport":"platform"}],
-["n12125540432",90886,195681,{"highway":"bus_stop","name":"Bladensburg Rd NE","public_transport":"platform"}],
-["n12125540440",41430,192173,{"highway":"bus_stop","name":"31st Pl NE at Theodore R Hagans Dr NE","public_transport":"platform"}],
-["n12125540441",37998,177327,{"highway":"bus_stop","name":"31st Pl NE at South Dakota Ave NE","public_transport":"platform"}],
+["n12125540432",90886,195681,{"highway":"bus_stop","name":"3174 Bladensburg Rd NE","public_transport":"platform"}],
 ["n12309453215",57086,140723,{"highway":"bus_stop","name":"South Dakota Ave NE at Franklin St NE","public_transport":"platform"}],
 ["n12309453218",56523,101788,{"highway":"bus_stop","name":"Franklin St NE at 26th St NE","public_transport":"platform"}],
 ["n12309453219",55197,95717,{"highway":"bus_stop","name":"Franklin St NE at 26th St NE","public_transport":"platform"}],
@@ -1108,7 +1106,6 @@
 ["n12941543219",182228,437,{"highway":"bus_stop","name":"18th St NE at Randolph St NE","public_transport":"platform"}],
 ["n12941543269",149718,2997,{"highway":"bus_stop","name":"18th St NE at Otis St NE","public_transport":"platform"}],
 ["n12941543270",103898,6567,{"highway":"bus_stop","name":"18th St NE at Jackson St NE","public_transport":"platform"}],
-["n12941543298",45898,142667,{"highway":"bus_stop","name":"Bladensburg Rd at South Dakota Ave","public_transport":"platform"}],
 ["n12941543300",177538,117607,{"highway":"bus_stop","name":"Randolph St NE at Eastern Ave NE","public_transport":"platform"}],
 ["n12941543366",134828,58767,{"highway":"bus_stop","name":"22nd St NE at South Dakota Ave NE","public_transport":"platform"}],
 ["n12941543369",83998,6847,{"highway":"bus_stop","name":"18th St NE at Hamlin St NE","public_transport":"platform"}],
@@ -1132,7 +1129,7 @@
 ["n12950713051",163070,149951,{"highway":"bus_stop","name":"Eastern Ave NE at Perry St NE","public_transport":"platform"}],
 ["n12950713052",161912,154525,{"highway":"bus_stop","name":"Eastern Ave NE at Perry St NE","public_transport":"platform"}],
 ["n12984450013",10196,136931,{"highway":"crossing"}],
-["n12987473923",53920,146600,{"highway":"bus_stop","name":"South Dakota Av NE at Bladensburg Rd NE","public_transport":"platform"}],
+["n12987473923",54421,146761,{"highway":"bus_stop","name":"South Dakota Av NE at Bladensburg Rd NE","public_transport":"platform"}],
 ["n12992097141",183290,126730,{"highway":"bus_stop","name":"Eastern Av NE at Bunker Hill Rd","public_transport":"platform"}],
 ["n12992098607",165900,198290,{"highway":"bus_stop","name":"Mt Rainier Terminal at Lane 1 Or 2","public_transport":"platform"}],
 ["n12992098612",149070,170470,{"highway":"bus_stop","name":"Eastern Av NE at Rhode Island Av NE","public_transport":"platform"}],
@@ -1230,7 +1227,8 @@
 ["n13848523410",19875,102336,{"highway":"crossing"}],
 ["n13848523411",22162,102161,{"highway":"crossing"}],
 ["n13848523412",16142,108625,{"highway":"crossing"}],
-["n13848523413",16583,109033,{"highway":"crossing"}]
+["n13848523413",16583,109033,{"highway":"crossing"}],
+["n14511092362",34679,176118,{"highway":"bus_stop","name":"South Dakota Ave NE at 31st Pl NE","public_transport":"platform"}]
 ],"lots":[
 ["w48066373",{"amenity":"parking"},[[87074,40600,86775,40615,86784,41615,87029,41785,87357,42553,87411,43143,87376,43890,87795,43884,87793,43716,88368,43703,88470,42939,88357,42513,87717,41048,87272,40653,87074,40600]]],
 ["w48066376",{"access":"private","amenity":"parking"},[[73107,5053,72711,5344,71305,6461,72029,7955,74502,7939,73107,5053]]],

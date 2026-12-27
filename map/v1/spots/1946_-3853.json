@@ -584,7 +584,6 @@
 ["n10171710133",135072,28922,{"highway":"crossing"}],
 ["n10176126270",-2074,157411,{"highway":"bus_stop","name":"Columbia Rd NW at Kalorama Rd NW","public_transport":"platform"}],
 ["n10179021169",125714,132561,{"highway":"crossing"}],
-["n10183399138",135640,91857,{"highway":"crossing"}],
 ["n10185716648",144405,74875,{"highway":"crossing"}],
 ["n10207736136",105144,45792,{"highway":"crossing"}],
 ["n10207736139",107295,43029,{"highway":"traffic_signals"}],

@@ -60,7 +60,7 @@
 ["n4524070730",176448,107205,{"highway":"bus_stop","name":"Island Crest Way & 82nd Ave SE","public_transport":"platform"}],
 ["n4527496697",146126,86013,{"highway":"bus_stop","name":"SE 40th St & 81st Ave SE","public_transport":"platform"}],
 ["n4527496698",141730,156270,{"highway":"bus_stop","name":"86th Ave SE & SE 40th St","public_transport":"platform"}],
-["n4527496699",145194,81479,{"highway":"bus_stop","name":"SE 40th St & 80th Ave SE","public_transport":"platform"}],
+["n4527496699",144552,82867,{"highway":"bus_stop","name":"SE 40th St & 80th Ave SE","public_transport":"platform"}],
 ["n4607154127",170340,116980,{"highway":"bus_stop","name":"Island Crest Way & SE 39th St","public_transport":"platform"}],
 ["n10765245144",145630,180001,{"highway":"crossing"}],
 ["n10765245145",146304,179179,{"highway":"crossing"}],
@@ -120,7 +120,12 @@
 ["n13375385540",121262,158604,{"highway":"stop"}],
 ["n13948821792",120424,202949,{"highway":"crossing"}],
 ["n13948855150",114743,191979,{"highway":"crossing"}],
-["n13948855151",114700,199589,{"highway":"crossing"}]
+["n13948855151",114700,199589,{"highway":"crossing"}],
+["n14503136505",145126,76242,{"highway":"crossing"}],
+["n14503136513",146214,89975,{"highway":"crossing"}],
+["n14503136535",146253,64452,{"highway":"crossing"}],
+["n14503136540",146414,76381,{"highway":"crossing"}],
+["n14503136543",145868,77266,{"highway":"crossing"}]
 ],"lots":[
 ["w111720055",{"access":"customers","amenity":"parking","parking":"surface"},[[174558,120035,170722,121563,170216,122207,169727,123010,169438,123896,169293,124834,169763,125129,169329,129475,172115,129528,183423,129394,183550,126417,182356,126470,181632,127597,180673,127677,177127,127999,176476,127570,175988,125666,175915,124325,176422,123171,176844,122194,176187,120248,174558,120035]]],
 ["w111720057",{"amenity":"parking"},[[134296,117997,134283,129149,137269,129157,137279,120818,143461,120833,143464,118020,134296,117997]]],

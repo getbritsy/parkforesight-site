@@ -35,7 +35,12 @@
 ["n14316309202",199598,46198,{"highway":"crossing"}],
 ["n14316309264",166741,23681,{"highway":"crossing"}],
 ["n14316309277",147374,52479,{"highway":"crossing"}],
-["n14316309296",129376,40015,{"highway":"crossing"}]
+["n14316309296",129376,40015,{"highway":"crossing"}],
+["n14519964880",202307,74683,{"highway":"bus_stop","name":"Springfield Ave At Indiana St","public_transport":"platform"}],
+["n14519964881",200518,51973,{"highway":"bus_stop","name":"Springfield Ave At Broadview Ave","public_transport":"platform"}],
+["n14519964882",198458,49622,{"highway":"bus_stop","name":"Springfield Ave 187' E Of Laurel Ave.","public_transport":"platform"}],
+["n14519964887",197135,25278,{"highway":"bus_stop","name":"Millburn Ave At Springfield Ave","public_transport":"platform"}],
+["n14519964888",203826,14798,{"highway":"bus_stop","name":"Millburn Ave At Manley Terrace","public_transport":"platform"}]
 ],"lots":[
 ["w527684602",{"amenity":"parking"},[[205536,58296,204947,58780,204848,58603,202301,60965,202479,61690,203070,61417,203023,61239,203727,60914,203772,61080,203976,60985,204138,61596,204691,61288,204522,60611,204615,60565,204947,61719,205087,61734,205490,61526,206119,61196,206597,60773,205536,58296]]],
 ["w1006861004",{"amenity":"parking","parking":"surface"},[[206374,73837,205080,75030,205709,76977,205651,77258,204898,78849,205319,79480,205132,80069,205625,80769,207818,76586,206374,73837]]],

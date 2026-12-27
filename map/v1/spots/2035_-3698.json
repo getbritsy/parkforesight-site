@@ -2219,7 +2219,8 @@
 ["n13685892614",25149,148931,{"highway":"bus_stop","name":"Broadway & Gerry Street","public_transport":"platform"}],
 ["n13685892616",41578,119169,{"highway":"bus_stop","name":"Broadway & Lorimer Street","public_transport":"platform"}],
 ["n14312271821",164943,72677,{"highway":"crossing"}],
-["n14413523314",190724,36577,{"highway":"bus_stop","public_transport":"platform"}]
+["n14413523314",190724,36577,{"highway":"bus_stop","public_transport":"platform"}],
+["n14507280005",136564,9484,{"emergency":"fire_hydrant"}]
 ],"lots":[
 ["w218403206",{"amenity":"parking"},[[186721,89051,185651,89230,186124,94156,184759,94384,185096,97896,187531,97489,186721,89051]]],
 ["w279772313",{"access":"private","amenity":"parking","fee":"yes","parking":"surface"},[[151203,68282,150422,69559,151830,71058,152031,70730,152576,69839,152606,69784,151203,68282]]],
